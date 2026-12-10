@@ -492,17 +492,17 @@ body {
 ## OUTPUT:
 
 ### Home Page
-![Home](screenshots/home.png)
+![alt text](<Screenshot 2026-12-10 191947.png>)
 
 ### Menu Page
-![Menu](screenshots/menu.png)
+![alt text](<Screenshot 2026-12-10 192009.png>)
 
 ### Administration Page
-![Administration](screenshots/administration.png)
-
+![Administration]
+![alt text](<Screenshot 2026-12-10 192026.png>)
 ### Contact Page
-![Contact](screenshots/contact.png)
-
+![Contact]
+![alt text](<Screenshot 2026-12-10 192039.png>)
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
